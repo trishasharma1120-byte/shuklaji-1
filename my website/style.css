@@ -1,0 +1,573 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #ffb7d5;
+    --dark-pink: #ed80b0;
+    --green: #77bd78;
+    --dark-green: #376b45;
+    --cream: #fff9ee;
+    --brown: #79543c;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-green);
+    font-family: 'Nunito', sans-serif;
+    overflow-x: hidden;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* LOADER */
+
+#loader {
+    position: fixed;
+    inset: 0;
+    background: #dff4d9;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    transition: opacity 0.7s;
+}
+
+#loader h2 {
+    font-family: 'Press Start 2P';
+    font-size: 12px;
+    line-height: 2;
+}
+
+#loader p {
+    font-weight: 800;
+}
+
+.loader-heart {
+    font-size: 65px;
+    animation: beat 0.8s infinite alternate;
+}
+
+.loading-bar {
+    width: 230px;
+    height: 17px;
+    border: 3px solid var(--dark-green);
+    background: white;
+}
+
+#progress {
+    width: 0;
+    height: 100%;
+    background: var(--dark-pink);
+    transition: width 0.1s;
+}
+
+/* MUSIC BUTTON */
+
+.music-btn {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 100;
+    border: 3px solid var(--dark-green);
+    background: var(--pink);
+    padding: 12px 17px;
+    border-radius: 8px;
+    font-weight: 900;
+    color: var(--dark-green);
+    box-shadow: 4px 4px 0 var(--dark-green);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    padding: 90px 20px 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#e7f7df, #fff0f5);
+    position: relative;
+}
+
+.top-label,
+.section-tag {
+    display: inline-block;
+    background: var(--pink);
+    border: 2px solid var(--dark-green);
+    padding: 12px 17px;
+    font-family: 'Press Start 2P';
+    font-size: 9px;
+    box-shadow: 4px 4px 0 var(--dark-green);
+    margin-bottom: 30px;
+}
+
+.small-text {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 6vw, 65px);
+    font-weight: 900;
+    color: #e477a8;
+    text-shadow: 3px 3px white;
+}
+
+.hero h1 span {
+    display: inline-block;
+    animation: beat 0.7s infinite alternate;
+}
+
+.hero-description {
+    max-width: 480px;
+    line-height: 1.8;
+    margin: 20px 0;
+    font-size: 17px;
+}
+
+/* MINECRAFT SCENE */
+
+.minecraft-scene {
+    width: min(600px, 95%);
+    height: 290px;
+    position: relative;
+    overflow: hidden;
+    border: 5px solid var(--dark-green);
+    background: linear-gradient(#b6e7f6, #eaf8e8);
+    box-shadow: 9px 9px 0 #a7c69c;
+    margin: 15px 0 30px;
+}
+
+.sun {
+    position: absolute;
+    top: 22px;
+    right: 55px;
+    font-size: 45px;
+}
+
+.cloud {
+    position: absolute;
+    font-size: 42px;
+}
+
+.cloud1 {
+    left: 40px;
+    top: 35px;
+}
+
+.cloud2 {
+    right: 130px;
+    top: 85px;
+}
+
+.pixel-heart {
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 90px;
+    filter: drop-shadow(5px 5px 0 #e477a8);
+    animation: float 2s infinite ease-in-out;
+}
+
+.ground {
+    position: absolute;
+    bottom: 0;
+    height: 75px;
+    width: 100%;
+    background: #956344;
+}
+
+.grass {
+    position: absolute;
+    top: 0;
+    height: 20px;
+    width: 100%;
+    background: #65a94e;
+    border-bottom: 5px solid #4c8d43;
+}
+
+.scene-caption {
+    position: absolute;
+    bottom: 28px;
+    width: 100%;
+    color: white;
+    font-family: 'Press Start 2P';
+    font-size: 10px;
+    text-shadow: 2px 2px #333;
+}
+
+.main-btn {
+    background: var(--green);
+    color: white;
+    border: 3px solid var(--dark-green);
+    padding: 17px 24px;
+    font-weight: 900;
+    font-size: 14px;
+    box-shadow: 5px 5px 0 var(--dark-green);
+    transition: 0.2s;
+}
+
+.main-btn:hover,
+.yes-btn:hover {
+    transform: translateY(-5px);
+    background: #5caa66;
+}
+
+.scroll-text {
+    margin-top: 25px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* PROPOSAL */
+
+.proposal,
+.result,
+.letter-section,
+.treasure-section,
+.gallery-section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.proposal {
+    background: #fff0f5;
+}
+
+h2 {
+    font-size: clamp(26px, 5vw, 40px);
+    margin-bottom: 25px;
+    color: #dc77a5;
+}
+
+.big-heart {
+    font-size: 85px;
+    animation: beat 0.8s infinite alternate;
+    margin: 15px;
+}
+
+.proposal-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 40px 25px;
+    background: white;
+    border: 4px solid var(--dark-green);
+    box-shadow: 10px 10px 0 var(--pink);
+}
+
+.proposal-card > p:first-child {
+    font-weight: 900;
+    color: var(--dark-pink);
+    margin-bottom: 20px;
+}
+
+.proposal-card h3 {
+    line-height: 1.8;
+    font-size: 22px;
+}
+
+.sub-message {
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.yes-btn,
+.no-btn {
+    border: 3px solid var(--dark-green);
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: 900;
+    box-shadow: 4px 4px 0 var(--dark-green);
+}
+
+.yes-btn {
+    background: var(--green);
+    color: white;
+}
+
+.no-btn {
+    background: var(--pink);
+    color: var(--dark-green);
+}
+
+.hint {
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+/* RESULT */
+
+.result {
+    display: none;
+    background: #e4f5df;
+}
+
+.result h2 {
+    font-family: 'Press Start 2P';
+    font-size: 30px;
+    margin: 25px;
+}
+
+.result h3 {
+    margin-bottom: 20px;
+}
+
+.result p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.celebration {
+    font-size: 45px;
+    animation: float 1s infinite alternate;
+}
+
+/* LETTER */
+
+.letter-section {
+    background: #e9f7e5;
+    display: none;
+}
+
+.letter-box {
+    max-width: 550px;
+    margin: 20px auto 35px;
+    background: #fffdf5;
+    border: 4px dashed #e477a8;
+    padding: 40px 25px;
+    box-shadow: 8px 8px 0 #a8d49d;
+}
+
+.letter-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.letter-box p {
+    line-height: 2;
+    margin: 18px 0;
+    font-size: 16px;
+}
+
+.letter-box h2 {
+    font-size: 28px;
+}
+
+.signature {
+    color: #dc77a5;
+    font-weight: 900;
+}
+
+/* TREASURE */
+
+.treasure-section {
+    display: none;
+    background: #fff0f5;
+}
+
+.chest {
+    display: inline-block;
+    padding: 30px;
+    margin: 25px;
+    background: #b57c48;
+    border: 5px solid #704525;
+    box-shadow: 7px 7px 0 #704525;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.chest span {
+    font-size: 75px;
+}
+
+.chest p {
+    color: white;
+    font-family: 'Press Start 2P';
+    font-size: 9px;
+    margin-top: 15px;
+}
+
+.chest:hover {
+    transform: scale(1.08);
+}
+
+.treasure-message {
+    display: none;
+    max-width: 500px;
+    margin: 25px auto;
+    background: white;
+    padding: 30px;
+    border: 4px solid var(--dark-green);
+    line-height: 2;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    background: #eaf7e5;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.photo-card {
+    width: 230px;
+    min-height: 240px;
+    background: white;
+    padding: 12px;
+    border: 4px solid var(--dark-green);
+    box-shadow: 7px 7px 0 var(--pink);
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+.photo-card:nth-child(2) {
+    transform: rotate(2deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(0);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.photo-placeholder {
+    display: none;
+    padding: 80px 5px;
+    background: #fff0f5;
+    font-weight: 900;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark-green);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.footer-heart {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+footer h2 {
+    font-family: 'Press Start 2P';
+    color: var(--pink);
+    font-size: 23px;
+}
+
+footer p {
+    margin: 15px;
+}
+
+.footer-small {
+    color: #ffd4e6;
+    font-weight: 800;
+}
+
+.copyright {
+    font-size: 10px;
+    opacity: 0.7;
+}
+
+/* ANIMATIONS */
+
+@keyframes beat {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-15px); }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    .hero {
+        padding-top: 100px;
+    }
+
+    .top-label,
+    .section-tag {
+        font-size: 8px;
+    }
+
+    .minecraft-scene {
+        height: 250px;
+    }
+
+    .proposal-card {
+        padding: 30px 15px;
+    }
+
+    .proposal-card h3 {
+        font-size: 18px;
+    }
+
+    .gallery {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .photo-card {
+        width: min(280px, 90%);
+    }
+
+    .music-btn {
+        top: 10px;
+        right: 10px;
+    }
+}
+.photo-card {
+    width: 260px;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}

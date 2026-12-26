@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A World For PRABHU JI 💚</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+        <div class="loader-heart">💗</div>
+        <h2>GENERATING YOUR WORLD...</h2>
+        <div class="loading-bar">
+            <div id="progress"></div>
+        </div>
+        <p>Made with love for PRABHU JI</p>
+    </div>
+
+    <!-- MUSIC -->
+    <audio id="music" loop>
+        <source src="music/ishq-wala-love.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" onclick="toggleMusic()">
+        🎵 Music
+    </button>
+
+    <!-- MAIN WEBSITE -->
+    <main id="website">
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="top-label">
+                ✦ A SPECIAL WORLD ✦
+            </div>
+
+            <p class="small-text">WELCOME TO MY LITTLE WORLD</p>
+
+            <h1>
+                Hey PRABHU JI!
+                <span>💗</span>
+            </h1>
+
+            <p class="hero-description">
+                I built this little Minecraft world...
+                just for someone very special.
+            </p>
+
+            <div class="minecraft-scene">
+                <div class="sun">☀️</div>
+                <div class="cloud cloud1">☁️</div>
+                <div class="cloud cloud2">☁️</div>
+
+                <div class="pixel-heart">💗</div>
+
+                <div class="ground">
+                    <div class="grass"></div>
+                </div>
+
+                <div class="scene-caption">
+                    OUR LITTLE WORLD 🌸
+                </div>
+            </div>
+
+            <button class="main-btn" onclick="goToProposal()">
+                ENTER MY WORLD 💚 →
+            </button>
+
+            <p class="scroll-text">↓ A little surprise awaits ↓</p>
+
+        </section>
+
+        <!-- PROPOSAL -->
+        <section class="proposal" id="proposal">
+
+            <div class="section-tag">LEVEL 01 • SPECIAL QUESTION</div>
+
+            <h2>One Question...</h2>
+
+            <div class="big-heart">💗</div>
+
+            <div class="proposal-card">
+
+                <p>Dear PRABHU JI,</p>
+
+                <h3>
+                    Will you be my favourite player
+                    in this little world called life?
+                </h3>
+
+                <p class="sub-message">
+                    Because every world feels better
+                    when you're in it. 🌷
+                </p>
+
+                <div class="buttons">
+                    <button class="yes-btn" onclick="sayYes()">
+                        YES! 💚
+                    </button>
+
+                    <button class="no-btn" id="noBtn"
+                        onclick="moveNoButton()">
+                        NO 🙈
+                    </button>
+                </div>
+
+                <p class="hint">Psst... choose wisely! ✨</p>
+
+            </div>
+        </section>
+
+        <!-- YES RESULT -->
+        <section class="result" id="result">
+            <div class="celebration">🎉 💗 🎉</div>
+
+            <h2>YAYYYYY!</h2>
+
+            <h3>PRABHU JI SAID YES! 🥹</h3>
+
+            <p>
+                You've unlocked my favourite level:
+                <strong>US FOREVER 💚</strong>
+            </p>
+
+            <button class="main-btn" onclick="showLetter()">
+                OPEN YOUR LOVE LETTER 💌
+            </button>
+        </section>
+
+        <!-- LOVE LETTER -->
+        <section class="letter-section" id="letter">
+
+            <div class="section-tag">LEVEL 02 • SECRET MESSAGE</div>
+
+            <div class="letter-box">
+                <div class="letter-icon">💌</div>
+
+                <h2>Dear PRABHU JI,</h2>
+
+                <p>
+                    If I could build an entire Minecraft world,
+                    I would still choose to spend my time
+                    in the little world where you're there.
+                </p>
+
+                <p>
+                    You're my favourite notification,
+                    my favourite person to talk to,
+                    and my favourite part of every day.
+                </p>
+
+                <p>
+                    I don't need diamonds or emeralds.
+                    Having you makes my world special. 💗
+                </p>
+
+                <h3>With lots of love,</h3>
+                <p class="signature">Your favourite person 🌸</p>
+            </div>
+
+            <button class="main-btn" onclick="showTreasure()">
+                UNLOCK THE TREASURE CHEST 🎁
+            </button>
+        </section>
+
+        <!-- TREASURE -->
+        <section class="treasure-section" id="treasure">
+
+            <div class="section-tag">LEVEL 03 • SECRET TREASURE</div>
+
+            <h2>Your Special Treasure</h2>
+
+            <div class="chest" onclick="openChest()">
+                <span>🎁</span>
+                <p>CLICK TO OPEN</p>
+            </div>
+
+            <div id="treasureMessage" class="treasure-message">
+                <h2>YOU ARE MY DIAMOND! 💎</h2>
+                <p>
+                    Out of all the blocks in this world,
+                    you're my favourite one.
+                </p>
+                <p>Love you, PRABHU JI! 💗</p>
+            </div>
+        </section>
+
+        <!-- PHOTO GALLERY -->
+        <section class="gallery-section">
+
+            <div class="section-tag">OUR LITTLE MEMORIES</div>
+
+            <h2>My Favourite Moments 📸</h2>
+
+            <div class="gallery">
+
+                <div class="photo-card">
+                    <img src="images/pic.4.png"
+                         alt="Our memory"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                    <div class="photo-placeholder">🌸 Add Photo 1</div>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/pic.2.png"
+                         alt="Our memory"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                    <div class="photo-placeholder">💗 Add Photo 2</div>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/pic.3.png"
+                         alt="Our memory"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                    <div class="photo-placeholder">✨ Add Photo 3</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-heart">💚</div>
+
+            <h2>THE END?</h2>
+
+            <p>
+                Nope! Our little world is just beginning.
+            </p>
+
+            <p class="footer-small">
+                Crafted with love for PRABHU JI.
+            </p>
+
+            <p class="copyright">
+                © OUR LITTLE WORLD • 2026
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
